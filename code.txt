@@ -1,0 +1,1396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HIMANSHU EDITS</title>
+<link rel="icon" type="image/png" href="Media/PFP/logo.png">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* ========================================
+           VARIABLES
+        ======================================== */
+
+        :root {
+            --bg: #070707;
+            --surface: #101010;
+            --text: #f4f4f4;
+            --muted: #888;
+            --border: #242424;
+            --red: #e50914;
+        }
+
+
+        /* ========================================
+           RESET
+        ======================================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+
+            background: #070707;
+            color: var(--text);
+
+            font-family: Helvetica, Arial, sans-serif;
+
+            -webkit-font-smoothing: antialiased;
+
+            position: relative;
+
+            min-height: 100vh;
+
+            overflow-x: hidden;
+        }
+
+
+        /* ========================================
+           THE BOYS BACKGROUND
+        ======================================== */
+
+        body::before {
+            content: "";
+
+            position: fixed;
+
+            top: -30px;
+            left: -30px;
+            right: -30px;
+            bottom: -30px;
+
+            background-image: url("The Boys.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            /* REAL BLUR */
+            filter: blur(14px);
+
+            /* How visible the wallpaper is */
+            opacity: 0.70;
+
+            z-index: -2;
+
+            pointer-events: none;
+        }
+
+
+        /* Very subtle dark layer */
+        body::after {
+            content: "";
+
+            position: fixed;
+
+            inset: 0;
+
+            background: rgba(0, 0, 0, 0.20);
+
+            z-index: -1;
+
+            pointer-events: none;
+        }
+
+
+        /* ========================================
+           LINKS
+        ======================================== */
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+
+        /* ========================================
+           CONTAINER
+        ======================================== */
+
+        .container {
+            width: min(1180px, 92%);
+            margin: 0 auto;
+        }
+
+
+        /* ========================================
+           NAVIGATION
+        ======================================== */
+
+        nav {
+            height: 68px;
+
+            position: sticky;
+            top: 0;
+
+            z-index: 10;
+
+            background: rgba(7, 7, 7, 0.78);
+
+            border-bottom: 1px solid var(--border);
+
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        .nav {
+            height: 100%;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+        }
+
+
+        /* Logo */
+        .logo {
+            font-family: 'Jost', sans-serif;
+            font-size: 15px;
+            font-weight: 800;
+            letter-spacing: 1.4px;
+
+            text-shadow:
+                0 0 8px rgba(255, 255, 255, 0.35),
+                0 0 18px rgba(255, 255, 255, 0.15);
+        }
+
+        .logo i {
+            color: var(--red);
+            font-style: normal;
+
+            text-shadow:
+                0 0 8px rgba(229, 9, 20, 0.9),
+                0 0 18px rgba(229, 9, 20, 0.65),
+                0 0 35px rgba(229, 9, 20, 0.35);
+        }
+
+
+        /* Navigation links */
+
+        .links {
+            display: flex;
+
+            gap: 27px;
+
+            color: #aaa;
+
+            font-size: 13px;
+        }
+
+        .links a {
+            font-family: 'Jost', sans-serif;
+
+            transition: color 0.2s ease;
+        }
+
+        .links a:hover {
+            color: #fff;
+        }
+
+
+        /* Social icons */
+
+        .socials {
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            margin-left: 24px;
+        }
+
+        .socials a {
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            width: 32px;
+            height: 32px;
+
+            color: #aaa;
+
+            border: 1px solid var(--border);
+
+            border-radius: 6px;
+
+            font-size: 14px;
+
+            transition:
+                color 0.2s ease,
+                border-color 0.2s ease,
+                transform 0.2s ease;
+        }
+
+        .socials a:hover {
+            color: #fff;
+
+            border-color: #444;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* ========================================
+           HERO
+        ======================================== */
+
+        .hero {
+            padding: 115px 0 100px;
+
+            border-bottom: 1px solid var(--border);
+
+            position: relative;
+        }
+
+
+        /* Live label */
+
+        .live {
+            margin-bottom: 20px;
+
+            color: #aaa;
+
+            font-size: 11px;
+
+            letter-spacing: 2px;
+        }
+
+        .live b {
+            display: inline-block;
+
+            width: 7px;
+            height: 7px;
+
+            margin-right: 8px;
+
+            background: var(--red);
+
+            border-radius: 50%;
+        }
+
+
+        /* Hero layout */
+
+        .hero-title {
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 50px;
+        }
+
+
+        /* Main heading */
+
+        .hero-title h1 {
+            max-width: 900px;
+
+            margin: 0;
+
+            font-size: clamp(50px, 8vw, 92px);
+
+            line-height: 0.92;
+
+            letter-spacing: -4px;
+        }
+
+        .hero-title h1 span {
+            color: var(--red);
+        }
+
+
+        /* ========================================
+           PROFILE PICTURE
+        ======================================== */
+
+        .hero-pfp {
+            width: 250px;
+            height: 250px;
+
+            object-fit: cover;
+
+            border-radius: 50%;
+
+            flex-shrink: 0;
+
+            border: 1px solid #242424;
+
+            box-shadow:
+                0 0 40px rgba(255, 255, 255, 0.06);
+        }
+
+
+        /* Hero paragraph */
+
+        .hero p {
+            max-width: 650px;
+
+            margin: 27px 0;
+
+            color: var(--muted);
+
+            font-size: 17px;
+
+            line-height: 1.65;
+        }
+
+
+        /* Small text */
+
+        .sub {
+            color: #888;
+
+            font-size: 12px;
+
+            letter-spacing: 0.5px;
+        }
+
+
+        /* ========================================
+           BUTTON
+        ======================================== */
+
+        .btn {
+            display: inline-block;
+
+            margin-top: 12px;
+
+            padding: 12px 18px;
+
+            background: var(--red);
+
+            border-radius: 6px;
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            transition:
+                transform 0.2s ease,
+                opacity 0.2s ease;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+
+            transform: translateY(-2px);
+        }
+
+
+        /* ========================================
+           SECTIONS
+        ======================================== */
+
+        section {
+            padding: 72px 0;
+
+            border-bottom: 1px solid var(--border);
+        }
+
+
+        /* Section heading */
+
+        .head {
+            display: flex;
+
+            align-items: flex-end;
+
+            justify-content: space-between;
+
+            gap: 20px;
+
+            margin-bottom: 27px;
+        }
+
+        .k {
+            color: var(--red);
+            font-family: 'Jost', sans-serif;
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            margin: 5px 0 0;
+            font-family: 'Jost', sans-serif;
+            font-size: 38px;
+            letter-spacing: -1.5px;
+        }
+
+        .note {
+            color: #777;
+
+            font-size: 12px;
+        }
+
+
+        /* ========================================
+           SELECTED WORK
+        ======================================== */
+
+        .feature {
+            display: grid;
+
+            grid-template-columns: 1.35fr 0.65fr;
+
+            gap: 14px;
+        }
+
+        .grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 14px;
+
+            margin-top: 14px;
+        }
+
+
+        /* Cards */
+
+        .card {
+            overflow: hidden;
+
+            background: rgba(16, 16, 16, 0.82);
+
+            border: 1px solid var(--border);
+
+            border-radius: 9px;
+
+            backdrop-filter: blur(6px);
+        }
+
+
+        /* Thumbnail */
+
+        .thumb {
+            display: grid;
+
+            place-items: center;
+
+            aspect-ratio: 16 / 10;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #191919,
+                    #0d0d0d
+                );
+
+            color: #3a3a3a;
+
+            font-size: 20px;
+
+            font-weight: 800;
+
+            letter-spacing: 2px;
+
+            overflow: hidden;
+        }
+
+        .feature .thumb {
+            aspect-ratio: 16 / 8;
+        }
+
+
+        /* Video */
+
+        .video-thumb {
+            padding: 0;
+
+            background: #000;
+        }
+
+        .video-thumb video {
+            width: 100%;
+            height: 100%;
+
+            display: block;
+
+            object-fit: cover;
+        }
+
+
+        /* Image */
+
+        .image-thumb {
+            padding: 0;
+        }
+
+        .image-thumb img {
+            width: 100%;
+            height: 100%;
+
+            display: block;
+
+            object-fit: cover;
+
+            transition: transform 0.4s ease;
+        }
+
+        .image-thumb:hover img {
+            transform: scale(1.03);
+        }
+
+
+        /* Card body */
+
+        .body {
+            padding: 17px;
+        }
+
+        .title {
+            font-size: 15px;
+
+            font-weight: 700;
+        }
+
+        .desc {
+            margin-top: 5px;
+
+            color: #777;
+
+            font-size: 12px;
+
+            line-height: 1.5;
+        }
+
+
+        /* ========================================
+           PORTFOLIO MEDIA
+        ======================================== */
+
+        .featured-video {
+            width: 100%;
+        }
+
+        .featured-video .video-16-9 {
+            aspect-ratio: 16 / 9;
+        }
+
+        .video-16-9 video {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: contain;
+            background: #000;
+        }
+
+        .sub-head {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 20px;
+            margin: 50px 0 16px;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+
+        .video-9-16 {
+            aspect-ratio: 9 / 16;
+            background: #000;
+        }
+
+        .video-9-16 video {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: contain;
+            background: #000;
+        }
+
+        .thumbnail-item {
+            aspect-ratio: 16 / 9;
+        }
+
+        .thumbnail-item img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .thumbnail-item:hover img {
+            transform: scale(1.03);
+        }
+
+
+        /* ========================================
+           SERVICES
+        ======================================== */
+
+        .services {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 12px;
+        }
+
+        .service {
+            padding: 28px;
+
+            background: rgba(16, 16, 16, 0.82);
+
+            border: 1px solid var(--border);
+
+            border-radius: 9px;
+
+            backdrop-filter: blur(6px);
+        }
+
+
+        .service strong {
+            display: block;
+
+            margin-bottom: 8px;
+
+            font-size: 16px;
+        }
+
+
+        .service p {
+            margin: 0;
+
+            color: #777;
+
+            font-size: 13px;
+
+            line-height: 1.6;
+        }
+
+
+        /* ========================================
+           ABOUT
+        ======================================== */
+
+        .about {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 70px;
+        }
+
+        .about p {
+            color: #999;
+
+            font-size: 14px;
+
+            line-height: 1.75;
+        }
+
+
+        /* Principles */
+
+        .principles {
+            display: grid;
+
+            gap: 10px;
+        }
+
+        .principle {
+            padding: 14px 0;
+
+            border-top: 1px solid var(--border);
+
+            font-size: 13px;
+        }
+
+        .principle span {
+            margin-right: 10px;
+
+            color: var(--red);
+        }
+
+
+        /* ========================================
+           CONTACT
+        ======================================== */
+
+        .contact {
+            padding: 90px 0;
+
+            text-align: center;
+        }
+
+        .contact p {
+            max-width: 600px;
+
+            margin: 13px auto 5px;
+
+            color: #777;
+
+            line-height: 1.6;
+        }
+
+        .mail {
+            display: inline-block;
+
+            margin-top: 24px;
+
+            font-size: 20px;
+
+            font-weight: 700;
+        }
+
+
+        /* ========================================
+           FOOTER
+        ======================================== */
+
+        footer {
+            padding: 28px 0;
+
+            color: #555;
+
+            font-size: 11px;
+
+            text-align: center;
+        }
+
+
+        /* ========================================
+           TABLET
+        ======================================== */
+
+        @media (max-width: 800px) {
+
+            .grid,
+            .services,
+            .portfolio-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .feature,
+            .about {
+                grid-template-columns: 1fr;
+            }
+
+            .links {
+                display: none;
+            }
+
+            .socials {
+                margin-left: auto;
+            }
+
+            .about {
+                gap: 30px;
+            }
+
+            .hero-title {
+                flex-direction: column;
+
+                align-items: flex-start;
+
+                gap: 35px;
+            }
+
+            .hero-pfp {
+                width: 150px;
+                height: 150px;
+            }
+        }
+
+
+
+        @media (max-width: 520px) {
+
+            .grid,
+            .services,
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-title h1 {
+                letter-spacing: -2.5px;
+            }
+
+            .hero {
+                padding: 85px 0;
+            }
+
+            .head {
+                display: block;
+            }
+
+            .note {
+                margin-top: 10px;
+            }
+
+            .hero-pfp {
+                width: 120px;
+                height: 120px;
+            }
+
+            .socials {
+                gap: 6px;
+            }
+
+            .sub-head {
+                display: block;
+            }
+
+            .sub-head .note {
+                margin-top: 8px;
+            }
+
+            .socials a {
+                width: 30px;
+                height: 30px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <nav>
+
+        <div class="container nav">
+
+            <a class="logo" href="#">
+                HIMANSHU <i>EDITS</i>
+            </a>
+
+
+            <div class="links">
+
+                <a href="#work">Work</a>
+
+                <a href="#services">Services</a>
+
+                <a href="#about">About</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <div class="socials" aria-label="Social links">
+
+                <a
+                    href="https://www.instagram.com/himanshu__ae/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                    title="Instagram"
+                >
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+
+                <a
+                    href="https://t.me/himnshu_fx"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Telegram"
+                    title="Telegram"
+                >
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+
+
+                <a
+                    href="https://www.youtube.com/channel/UC2jHrzj6qOkQSsskXFgpv-Q"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="YouTube"
+                    title="YouTube"
+                >
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+
+    <header class="hero">
+
+        <div class="container">
+
+
+            <div class="live">
+
+                <b></b>
+
+                VIDEO EDITOR · GRAPHIC DESIGNER
+
+            </div>
+
+
+            <div class="hero-title">
+
+
+                <h1>
+
+                    FOCUSES ON
+                    <span>QUALITY</span>
+
+                    <br>
+
+                    OVER QUANTITY.
+
+                </h1>
+
+
+                <img
+                    class="hero-pfp"
+                    src="Media/PFP/Profile.png"
+                    alt="Himanshu Edits Profile"
+                >
+
+
+            </div>
+
+
+            <p>
+
+                I create sharp, intentional edits for creators
+                who care about how their content feels —
+                not just how much content they publish.
+
+            </p>
+
+
+            <div class="sub">
+
+                SHORT-FORM VIDEO · THUMBNAILS · CREATIVE EDITS
+
+            </div>
+
+
+            <a
+                class="btn"
+                href="#work"
+            >
+
+                Explore My Work →
+
+            </a>
+
+
+        </div>
+
+    </header>
+
+
+    <section id="work">
+        <div class="container">
+
+            <div class="head">
+                <div>
+                    <div class="k">Selected Work</div>
+                    <h2>Work that speaks for itself.</h2>
+                </div>
+
+                <div class="note">
+                    A small collection.<br>
+                    Only the work worth showing.
+                </div>
+            </div>
+
+            <!-- FEATURED 16:9 VIDEO -->
+            <div class="card featured-video">
+                <div class="thumb video-thumb video-16-9">
+                    <video controls preload="metadata">
+                        <source src="Media/Videos/main-video.mp4" type="video/mp4">
+                        Your browser does not support video.
+                    </video>
+                </div>
+
+                <div class="body">
+                    <div class="title">Featured Video Edit</div>
+                    <div class="desc">
+                        30-second 16:9 video edit with intentional pacing,
+                        music sync, sound design and visual direction.
+                    </div>
+                </div>
+            </div>
+
+            <!-- SHORT-FORM -->
+            <div class="sub-head">
+                <div class="k">Short-Form</div>
+                <div class="note">9:16 vertical edits</div>
+            </div>
+
+            <div class="portfolio-grid shorts-grid">
+
+                <div class="card">
+                    <div class="thumb video-thumb video-9-16">
+                        <video controls preload="metadata">
+                            <source src="Media/Reels/reel1.mp4" type="video/mp4">
+                            Your browser does not support video.
+                        </video>
+                    </div>
+                    <div class="body">
+                        <div class="title">Short-form Edit 01</div>
+                        <div class="desc">
+                            Fast pacing, captions, music sync and purposeful effects.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="thumb video-thumb video-9-16">
+                        <video controls preload="metadata">
+                            <source src="Media/Reels/reel2.mp4" type="video/mp4">
+                            Your browser does not support video.
+                        </video>
+                    </div>
+                    <div class="body">
+                        <div class="title">Short-form Edit 02</div>
+                        <div class="desc">
+                            Clean cuts, visual rhythm and retention-focused editing.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="thumb video-thumb video-9-16">
+                        <video controls preload="metadata">
+                            <source src="Media/Reels/reel3.mp4" type="video/mp4">
+                            Your browser does not support video.
+                        </video>
+                    </div>
+                    <div class="body">
+                        <div class="title">Short-form Edit 03</div>
+                        <div class="desc">
+                            Strong hook, dynamic pacing, captions and sound design.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- THUMBNAILS -->
+            <div class="sub-head">
+                <div class="k">Thumbnails</div>
+                <div class="note">YouTube / creative design</div>
+            </div>
+
+            <div class="portfolio-grid thumbnails-grid">
+
+                <div class="card">
+                    <div class="thumb image-thumb thumbnail-item">
+                        <img src="Media/Thumbnails/thumbnail1.jpg" alt="YouTube Thumbnail 01">
+                    </div>
+                    <div class="body">
+                        <div class="title">YouTube Thumbnail 01</div>
+                        <div class="desc">
+                            Strong composition, hierarchy and visual hook.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="thumb image-thumb thumbnail-item">
+                        <img src="Media/Thumbnails/thumbnail2.jpg" alt="YouTube Thumbnail 02">
+                    </div>
+                    <div class="body">
+                        <div class="title">YouTube Thumbnail 02</div>
+                        <div class="desc">
+                            Bold subject focus with clear thumbnail readability.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="thumb image-thumb thumbnail-item">
+                        <img src="Media/Thumbnails/thumbnail3.jpg" alt="YouTube Thumbnail 03">
+                    </div>
+                    <div class="body">
+                        <div class="title">YouTube Thumbnail 03</div>
+                        <div class="desc">
+                            Designed to communicate the video's idea instantly.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="services">
+
+        <div class="container">
+
+
+            <div class="head">
+
+                <div>
+
+                    <div class="k">
+                        What I Do
+                    </div>
+
+                    <h2>
+                        Focused creative services.
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="services">
+
+
+                <div class="service">
+
+                    <strong>
+                        Shorts & Reels
+                    </strong>
+
+                    <p>
+
+                        Clean cuts, captions,
+                        music sync, pacing
+                        and purposeful effects.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="service">
+
+                    <strong>
+                        YouTube Editing
+                    </strong>
+
+                    <p>
+
+                        Story-driven edits with rhythm,
+                        structure and a polished finish.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="service">
+
+                    <strong>
+                        Thumbnail Design
+                    </strong>
+
+                    <p>
+
+                        Strong visual hierarchy designed
+                        to communicate the video instantly.
+
+                    </p>
+
+                </div>
+
+
+
+                <div class="service">
+
+                    <strong>
+                        Creative Edits
+                    </strong>
+
+                    <p>
+
+                        Stylized edits, cinematic moments
+                        and custom visual treatments.
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="about">
+
+        <div class="container about">
+
+
+            <div>
+
+                <div class="k">
+                    The Philosophy
+                </div>
+
+                <h2>
+                    Less, but better.
+                </h2>
+
+
+                <p>
+
+                    I don't try to fill a portfolio with hundreds
+                    of average pieces. The goal is simple:
+                    make every frame intentional, every cut meaningful
+                    and every final export something I'm proud
+                    to put my name on.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="principles">
+
+
+                <div class="principle">
+
+                    <span>01</span>
+
+                    Quality before quantity.
+
+                </div>
+
+
+                <div class="principle">
+
+                    <span>02</span>
+
+                    Clean visuals over unnecessary effects.
+
+                </div>
+
+
+                <div class="principle">
+
+                    <span>03</span>
+
+                    Every project gets its own visual direction.
+
+                </div>
+
+
+                <div class="principle">
+
+                    <span>04</span>
+
+                    Clear communication from brief to final export.
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section
+        id="contact"
+        class="contact"
+    >
+
+        <div class="container">
+
+
+            <div class="k">
+                Start a Project
+            </div>
+
+
+            <h2>
+                Have something worth creating?
+            </h2>
+
+
+            <p>
+
+                Send the footage, reference or idea.
+                I'll review the project and get back
+                to you with the approach and scope.
+
+            </p>
+
+
+            <a
+                class="mail"
+                href="mailto:harryitsyours@gmail.com"
+            >
+
+                harryitsyours@gmail.com
+
+            </a>
+
+
+            <div>
+
+                <a
+                    class="btn"
+                    href="mailto:harryitsyours@gmail.com"
+                >
+
+                    Let's Talk →
+
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        © 2026 HIMANSHU EDITS
+
+    </footer>
+
+
+</body>
+
+</html>
